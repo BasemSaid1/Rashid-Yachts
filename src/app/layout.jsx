@@ -5,10 +5,11 @@ import "./globals.css";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import WhatsAppButton from "./_components/whatsAppButtom/page";
+import LoadingWrapper from "./_components/LoadingWrapper";
 
 export const metadata = {
-  title: "Rashid Yachts",
-  description: "Luxury Rashid yachts website",
+  title: "Adsamy Yachts",
+  description: "Luxury Adsamy yachts website",
   icons: {
     icon: [{ url: "/favicon.svg" }],
     shortcut: "/favicon.svg",
@@ -21,7 +22,10 @@ export default function RootLayout({ children }) {
       <body>
         <Navbar />
         <div className="flex flex-col justify-between min-h-screen">
-          <div className="w-full mx-auto">{children}</div>
+          <div className="w-full mx-auto">
+            {" "}
+            <LoadingWrapper>{children}</LoadingWrapper>
+          </div>
           <div>
             <Footer />
           </div>

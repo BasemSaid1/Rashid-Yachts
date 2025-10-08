@@ -148,7 +148,7 @@ export default function Home() {
               </h2>
               <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mt-6 rounded-full"></div>
               <p className="text-xl sm:text-xl md:text-xl font-bold text-white mt-5 mb-4">
-                Rashid Yachts – No.1 Yacht Rental Company in Dubai
+                Adsamy Yachts – No.1 Yacht Rental Company in Dubai
               </p>
             </div>
           </div>
@@ -164,13 +164,13 @@ export default function Home() {
               <div className="space-y-6 animate-fadeInUp">
                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold">
                   <span className="text-yellow-800 block">
-                    About Us- Rashid Yachts
+                    About Us- Adsamy Yachts
                   </span>
                 </h2>
 
                 <div className="space-y-4 text-white leading-relaxed">
                   <p className="text-base sm:text-lg">
-                    Rashid Yachts Charter is the No.1 yacht rental company in
+                    Adsamy Yachts Charter is the No.1 yacht rental company in
                     Dubai and yacht charter in Dubai, with a wide range of
                     yachts to choose from, we are sure to have the perfect one
                     for your needs. Since 2006, we have provided an
@@ -536,7 +536,7 @@ export default function Home() {
             <div className="inline-block relative">
               <h1 className="relative text-5xl md:text-7xl font-black text-white mb-6 leading-tight">
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-200 via-purple-200 to-pink-200 animate-gradient">
-                  Rashid Yachts EXPERIENCE
+                  Adsamy Yachts EXPERIENCE
                 </span>
               </h1>
             </div>

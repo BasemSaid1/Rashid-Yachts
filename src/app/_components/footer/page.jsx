@@ -11,7 +11,7 @@ export default function Footer() {
     { name: "About us", path: "/about" },
     { name: "Contact us", path: "/contact" },
     { name: "FAQs", path: "#" },
-    { name: "Why Rashid Yachts?", path: "#" },
+    { name: "Why Adsamy Yachts?", path: "#" },
     { name: "Terms And Conditions", path: "#" },
   ];
 
@@ -40,10 +40,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand Section */}
           <div className="lg:col-span-1">
-            <h2 className="text-2xl font-bold mb-4">Rashid Yachts</h2>
+            <h2 className="text-2xl font-bold mb-4">Adsamy Yachts</h2>
             <p className="text-gray-300 mb-4 leading-relaxed">
               Join our community of discerning seafarers and yacht enthusiasts.
-              Follow us on Instagram, @Rashid Yachts and witness the Rashid
+              Follow us on Instagram, @Adsamy Yachts and witness the Adsamy
               Yachts difference for yourself.
             </p>
             <div className="flex items-center space-x-4">
@@ -55,7 +55,7 @@ export default function Footer() {
               >
                 <FaInstagram size={20} />
               </a>
-              <span className="text-gray-300">@Rashid Yachts</span>
+              <span className="text-gray-300">@Adsamy Yachts</span>
             </div>
           </div>
 
@@ -105,7 +105,7 @@ export default function Footer() {
 
             <div className="mb-4">
               <h4 className="font-medium mb-2 text-gray-200">
-                Locate Rashid Yachts with ease!
+                Locate Adsamy Yachts with ease!
               </h4>
 
               {/* Map Placeholder */}

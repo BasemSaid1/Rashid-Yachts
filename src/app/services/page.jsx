@@ -182,7 +182,7 @@ export default function ServicesPage() {
         <div className="relative z-10 h-full flex items-center justify-center text-center px-4">
           <div className="max-w-4xl">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">
-              Luxury Rashid Yachts Services
+              Luxury Adsamy Yachts Services
             </h1>
             <p className="text-xl md:text-2xl text-gray-300 mb-8">
               Experience Dubai's finest yacht charters for every occasion

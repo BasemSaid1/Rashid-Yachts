@@ -59,14 +59,14 @@ export default function ContactPage() {
     {
       icon: FaEnvelope,
       title: "Email Us",
-      details: "info@Rashid Yachts.com",
-      link: "mailto:info@Rashid Yachts.com",
+      details: "info@Adsamy Yachts.com",
+      link: "mailto:info@Adsamy Yachts.com",
       color: "text-red-400",
     },
     {
       icon: FaMapMarkerAlt,
       title: "Visit Us",
-      details: "Rashid Yachts",
+      details: "Adsamy Yachts",
       link: "https://maps.google.com/?q=Adsamy",
       color: "text-purple-400",
     },
@@ -80,7 +80,7 @@ export default function ContactPage() {
     {
       icon: FaInstagram,
       title: "Follow Us",
-      details: "@Rashid Yachts",
+      details: "@Adsamy Yachts",
       link: "https://www.instagram.com/adsamyeg?igsh=M21sMTZqa2wzcTFm",
       color: "text-pink-400",
     },
@@ -108,7 +108,7 @@ export default function ContactPage() {
               Contact Us
             </h1>
             <p className="text-xl md:text-2xl text-gray-300">
-              Get in touch with Rashid Yachts. We're here to make your luxury
+              Get in touch with Adsamy Yachts. We're here to make your luxury
               yacht experience unforgettable.
             </p>
           </div>

@@ -36,7 +36,7 @@ export default function Home() {
   const yachts = [
     {
       id: 1,
-      name: "44 FT Yacht - Rashid Majesty",
+      name: "44 FT Yacht - Adsamy Majesty",
       oldPrice: "Dh 900",
       price: "Dh 599",
       length: "44 FT",
@@ -47,7 +47,7 @@ export default function Home() {
     },
     {
       id: 2,
-      name: "40 FT Yacht - Rashid VanDutch",
+      name: "40 FT Yacht - Adsamy VanDutch",
       oldPrice: "Dh 2,499",
       price: "Dh 1,999",
       length: "40 FT",
@@ -58,7 +58,7 @@ export default function Home() {
     },
     {
       id: 3,
-      name: "54 FT Yacht - Rashid Pershing (White)",
+      name: "54 FT Yacht - Adsamy Pershing (White)",
       oldPrice: "Dh 4,500",
       price: "Dh 3,500",
       length: "54 FT",
@@ -69,7 +69,7 @@ export default function Home() {
     },
     {
       id: 4,
-      name: "54 FT Yacht - Rashid Pershing",
+      name: "54 FT Yacht - Adsamy Pershing",
       oldPrice: "Dh 2,499",
       price: "Dh 1,999",
       length: "54 FT",
@@ -80,7 +80,7 @@ export default function Home() {
     },
     {
       id: 5,
-      name: "40 FT Yacht - Rashid VanDutch",
+      name: "40 FT Yacht - Adsamy VanDutch",
       oldPrice: "Dh 900",
       price: "Dh 599",
       length: "40 FT",
@@ -91,7 +91,7 @@ export default function Home() {
     },
     {
       id: 6,
-      name: "44 FT Yacht - Rashid Majesty",
+      name: "44 FT Yacht - Adsamy Majesty",
       oldPrice: "Dh 4,500",
       price: "Dh 3,500",
       length: "44 FT",
@@ -102,7 +102,7 @@ export default function Home() {
     },
     {
       id: 7,
-      name: "54 FT Yacht - Rashid Pershing (White)",
+      name: "54 FT Yacht - Adsamy Pershing (White)",
       oldPrice: "Dh 2,499",
       price: "Dh 1,999",
       length: "54 FT",
@@ -113,7 +113,7 @@ export default function Home() {
     },
     {
       id: 8,
-      name: "40 FT Yacht - Rashid VanDutch",
+      name: "40 FT Yacht - Adsamy VanDutch",
       oldPrice: "Dh 900",
       price: "Dh 599",
       length: "40 FT",
@@ -124,7 +124,7 @@ export default function Home() {
     },
     {
       id: 9,
-      name: "44 FT Yacht - Rashid Majesty",
+      name: "44 FT Yacht - Adsamy Majesty",
       oldPrice: "Dh 4,500",
       price: "Dh 3,500",
       length: "44 FT",
@@ -385,10 +385,10 @@ export default function Home() {
       <div className="container mx-auto px-4 py-8">
         <div className="text-center mb-8">
           <h1 className="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">
-            Rashid SUPER YACHT CHARTER DUBAI
+            Adsamy SUPER YACHT CHARTER DUBAI
           </h1>
           <h2 className="text-2xl md:text-4xl font-semibold text-gray-200">
-            13|ft Yacht - Rashid Sunseeker
+            13|ft Yacht - Adsamy Sunseeker
           </h2>
         </div>
 
@@ -398,7 +398,7 @@ export default function Home() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <Image
                 src="/images/yachtphoto1.jpg"
-                alt="Elite Sunseeker Yacht"
+                alt="Adsamy Yacht"
                 width={800}
                 height={600}
                 className="w-full h-auto object-cover"
